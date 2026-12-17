@@ -1,0 +1,27 @@
+.caja{
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    gap: 5px;
+}
+
+.entrada{
+    width: fit-content;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    
+}
+
+button{
+    margin-top: 14px;
+    width: fit-content;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+label{
+    color: white;
+}
